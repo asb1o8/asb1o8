@@ -137,7 +137,8 @@
   ![](https://github-contributor-stats.vercel.app/api?username=asb1o8&limit=5&theme=yeblu&combine_all_yearly_contributions=true) 
 </details> -->
 
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/asb1o8)
+ ##  Support my work
+ <a href="https://www.buymeacoffee.com/asb1o8" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/arial-yellow.png" alt="Buy Me A Coffee" style="width: 250px !important" ></a>
 <br>
 
 <div align="center">
