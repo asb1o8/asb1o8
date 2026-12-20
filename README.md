@@ -77,7 +77,6 @@
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
-📧 vajra708@proton.me
 <br>
 
 
